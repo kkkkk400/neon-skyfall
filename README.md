@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/kkkkk400/neon-skyfall/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/kkkkk400/neon-skyfall/reward.svg)
+
+https://make.fun/bounty/best-flight-game-20261220-1200
+
 # NEON SKYFALL — Flight Game
 
 A complete, original, neon-future flight shooter that runs **offline in a desktop browser**.
