@@ -1,6 +1,6 @@
-![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
-![rank](https://make.fun/badge/best-flight-game-20261220-1200/kkkkk400/neon-skyfall/rank.svg)
-![reward](https://make.fun/badge/best-flight-game-20261220-1200/kkkkk400/neon-skyfall/reward.svg)
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/kkkkk400/neon-skyfall/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/kkkkk400/neon-skyfall/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
 
 https://make.fun/bounty/best-flight-game-20261220-1200
 
